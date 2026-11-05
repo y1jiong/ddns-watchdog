@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	Version           = "2.0.1"
+	Version           = "2.0.2"
 	DefaultAPIUrl     = "https://yzyweb.cn/ddns-watchdog"
 	DefaultIPv6APIUrl = "https://yzyweb.cn/ddns-watchdog6"
 	projectUrl        = "https://github.com/y1jiong/ddns-watchdog"
